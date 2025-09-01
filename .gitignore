@@ -1,0 +1,14 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.packages
+.pub/
+*.lock
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# macOS
+*.DS_Store
